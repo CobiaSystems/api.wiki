@@ -1,8 +1,15 @@
 #Premium
+Premium is a service that offers a more detailed insight about potential customers based on behaviors.
 
-##Get Premiums
+Get Premiums
+---
+Request a list of premium entries for currently selected retail.
+> Requires a Cobia Token
 
 ###Parameters
+* limit - How many premium results to return. Default: 100, maximum: 100
+* page - Which page to return. Default: 1.
+* getCount - true or false, get the total count of results as a response. Default: true
 
 ###Request Example
 ```
@@ -10,3 +17,22 @@ curl 'http://cobiasystems.com/rest/admin/premium/get_premiums' --data 'limit=100
 ```
 
 ###Response Example
+
+```
+{  
+   "Status":1,
+   "Message":"Premium",
+   "Data":{  
+      "premiums":[  
+
+      ],
+      "users":[  
+
+      ],
+      "data":[  
+
+      ]
+   },
+   "Count":"0"
+}
+```
