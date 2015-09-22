@@ -9,7 +9,7 @@ Request a token from cobia for future requests.
 
 ###Request Example
 ```
-curl 'http://cobiasystems.lc/rest/public/account/login_basic' -H 'Accept-Encoding: gzip, deflate' -H 'Content-Type: application/x-www-form-urlencoded; charset=UTF-8' -H 'Accept: application/json, text/javascript, */*; q=0.01' --data 'email=email%40cobiasystems.com&password=apasswordhere' --compressed
+curl 'http://cobiasystems.lc/rest/public/account/login_basic' --data 'email=email%40cobiasystems.com&password=apasswordhere'
 ```
 
 ###Response Example
