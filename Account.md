@@ -5,6 +5,8 @@ Login Basic
 ---
 Request a Cobia Token for authenticated future requests.
 
+> Note: Your session cookie will also store a reference to this token, making the requirement to pass a token as a parameter optional based on how you are providing data to future REST calls.
+
 ###Parameters
 * email - Email to log in with
 * password - Password to log in with
