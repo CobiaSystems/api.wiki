@@ -3,7 +3,7 @@ Logging in to Cobia Systems requires an account to be made. An account represent
 
 Login Basic
 ---
-Request a token from cobia for future requests.
+Request a Cobia Token for authenticated future requests.
 
 ###Parameters
 * email - Email to log in with
