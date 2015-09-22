@@ -1,7 +1,8 @@
 #Account
 Logging in to Cobia Systems requires an account to be made. An account represents the authenticated user's entity.
 
-##Login Basic
+Login Basic
+---
 Request a token from cobia for future requests.
 
 ###Parameters
