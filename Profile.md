@@ -46,3 +46,36 @@ curl 'http://cobiasystems.com/rest/admin/profile/list'
    ]
 }
 ```
+
+Add
+---
+Add a new profile.
+> Requires a Cobia Token
+
+###Parameters
+* name - Name of Profile
+* description - Description of Profile
+* address - Physical address of Profile
+* address_cont - Second line address of Profile
+* state - ID of state, based on [Location](https://github.com/CobiaSystems/api/wiki/Location) Resource
+* city - ID of city, based on [Location](https://github.com/CobiaSystems/api/wiki/Location) Resource
+* country - ID of country, based on [Location](https://github.com/CobiaSystems/api/wiki/Location) Resource
+* postal_code - ID of zip code
+* phone - ID of phone, no dashes, only number values.
+
+###Request Example
+```
+curl 'http://cobiasystems.com/rest/admin/profile/add' --data ''name=Another+New+Profile&category=14&logo=C%3A%5Cfakepath%5Cburn-after-reading.jpg&description=Lorem+ipsum+dolar+sit+amet+vestibulum&website=http%3A%2F%2Fwhatever.com&address=55+Atari+Ave&address_continued=%231200&state=1048&city=1043424&country=234&postal_code=55231&phone=2065555555'
+```
+
+###Response Example
+
+```
+{  
+   "Status":1,
+   "Message":"Successfully added profile Whatever",
+   "Data":""
+}
+```
+
+
