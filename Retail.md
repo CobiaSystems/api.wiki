@@ -1,5 +1,5 @@
 #Retail
-Retail represents a grouping profile inside Cobia Systems. Many accounts may have access to a single retail. 
+Retail represents a profile inside Cobia Systems. Many accounts may have access to one retail, and one account may have access to many retails.
 
 List
 ---
