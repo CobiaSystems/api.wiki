@@ -5,7 +5,7 @@ Get Purchase Profiles
 ---
 Get profiles of past purchases.
 
-> Note: A successful request to this REST method will return a cookie session containing a reference to the token, making the requirement to pass a cobia token as a parameter optional if your client retains cookie data.
+> Requires a Cobia Token
 
 ###Parameters
 None
