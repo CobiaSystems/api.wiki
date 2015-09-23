@@ -4,7 +4,8 @@ Premium is a service that offers a more detailed insight about potential custome
 Get Premiums
 ---
 Request a list of premium entries for currently selected retail.
-> Requires a Cobia Token
+
+> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
 
 ###Parameters
 * limit - How many premium results to return. Default: 100, maximum: 100

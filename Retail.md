@@ -4,7 +4,9 @@ Retail represents a profile inside Cobia Systems. Many accounts may have access 
 List
 ---
 Request a list of retails provided account has access to.
-> Requires a Cobia Token
+
+
+> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
 
 ###Parameters
 None

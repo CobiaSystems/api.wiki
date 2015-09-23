@@ -5,7 +5,7 @@ Get Current Campaigns
 ---
 Get a list of all currently running campaigns
 
-> Requires a Cobia Token
+> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
 
 ###Parameters
 None
