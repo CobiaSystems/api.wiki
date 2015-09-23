@@ -1,4 +1,6 @@
-# Authentication Guide
+# Rest Style and Structure.
+
+* All requests are POST
 
 ## Rest Methods
 The REST methods have almost the same response: a JSON encapsulated object consisting of the following properties:
