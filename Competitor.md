@@ -1,0 +1,56 @@
+#Competitor
+The `Competitor` resource is used for managing competitors of a given profile.
+
+Add
+---
+Add a competitor to the current profile
+
+> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
+
+###Parameters
+users - Array of users to add
+
+###Request Example
+```
+curl 'http://cobiasystems.com/rest/admin/competitor/add' --data 'users='
+```
+
+###Response Example
+
+```
+
+```
+
+Get Competitors
+---
+Get a list of competitors for the current profile
+
+> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
+
+###Parameters
+limit (optional) - How many results per page, default: 10
+page (optional) - which page, default: 1
+
+###Request Example
+```
+curl 'http://cobiasystems.com/rest/admin/competitor/get_competitors' --data 'limit=10&page=1'
+```
+
+###Response Example
+
+```
+{  
+   "Status":1,
+   "Message":"Competitors",
+   "Data":[  
+      {  
+         "id":"554",
+         "follow_count":"40",
+         "user_name":"Mandakhnaran Khuder",
+         "user_screen_name":"khuderm",
+         "network_type":"2",
+         "create_date":"2015-09-16 13:31:40"
+      }
+   ]
+}
+```

@@ -1,7 +1,7 @@
 #Profile
 Profile represents a profile inside Cobia Systems. Many accounts may have access to one retail, and one account may have access to many retails.
 
-List
+Get Profiles
 ---
 Request a list of profiles provided account has access to.
 
@@ -13,7 +13,7 @@ None
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/profile/list'
+curl 'http://cobiasystems.com/rest/admin/profile/get_profiles'
 ```
 
 ###Response Example
@@ -49,10 +49,27 @@ curl 'http://cobiasystems.com/rest/admin/profile/list'
 }
 ```
 
+
+Switch
+---
+Switch to a different profile.
+> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
+
+###Parameters
+* retail_id - Retail ID to switch to
+
+###Request Example
+```
+
+```
+
+###Response Example
+```
+```
 Add
 ---
 Add a new profile.
-> Requires a Cobia Token
+> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
 
 ###Parameters
 * name - Name of Profile
