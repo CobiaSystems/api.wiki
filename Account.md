@@ -1,11 +1,11 @@
 #Account
-Logging in to Cobia Systems requires an account to be made. An account represents the authenticated user's entity.
+The `Account` resource contains account-related actions, such as logging in, resetting your password, or creating an account. 
 
 Login Basic
 ---
 Request a Cobia Token for authenticated future requests.
 
-> Note: Your session cookie will also store a reference to this token, making the requirement to pass a token as a parameter optional based on how you are providing data to future REST calls.
+> Note: A successful request to this REST method will return a cookie session containing a reference to the token, making the requirement to pass a cobia token as a parameter optional if your client retains cookie data.
 
 ###Parameters
 * email - Email to log in with
