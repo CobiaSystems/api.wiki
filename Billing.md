@@ -5,7 +5,7 @@ Get Purchase Profiles
 ---
 Get profiles of past purchases.
 
-> Requires a Cobia Token
+> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
 
 ###Parameters
 None
