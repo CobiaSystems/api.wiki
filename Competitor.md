@@ -8,7 +8,9 @@ Add a competitor to the current profile
 > Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
 
 ###Parameters
-users - Array of users to add
+Name | Type | Description
+-----|------|--------------
+`users`|`Array`|Array of users to add
 
 ###Request Example
 ```

@@ -8,9 +8,11 @@ Get a list of all current leads
 > Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
 
 ###Parameters
-* limit - How many leads per page, default: 10, maximum: 200 
-* page - Which page offset to display, default: 1
-* type - Which types of leads to result, default: 2
+Name | Type | Description
+-----|------|--------------
+`limit`|`integer`|How many leads per page, default: 10, maximum: 200
+`page`|`integer`|Which page offset to display, default: 1
+`type`|`integer`|Which types of leads to result, default: 2
 
 ###Request Example
 ```

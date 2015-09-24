@@ -6,7 +6,9 @@ State
 Get a list of all states, US is the current recommended parameter, which is passed the ID 234
 
 ###Parameters
-country_id - Which country ID to get states for
+Name | Type | Description
+-----|------|--------------
+`country_id`|`integer`|`Which country ID to get states for`
 
 ###Request Example
 ```
@@ -48,7 +50,10 @@ City
 Get a list of all cities with provided state
 
 ###Parameters
-state_id - Which state ID to get cites for
+
+Name | Type | Description
+-----|------|--------------
+`state_id`|`integer`|`Which state ID to get cites for`
 
 ###Request Example
 ```

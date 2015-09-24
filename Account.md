@@ -8,8 +8,10 @@ Request a Cobia Token for authenticated future requests.
 > Note: A successful request to this REST method will return a cookie session containing a reference to the token, making the requirement to pass a cobia token as a parameter optional if your client retains cookie data.
 
 ###Parameters
-* email - Email to log in with
-* password - Password to log in with
+Name | Type | Description
+-----|------|--------------
+`email`|`string`|Email to log in with. Requires @ and . (standard email requirements)
+`password`|`string`|Password to log in with.
 
 ###Request Example
 ```

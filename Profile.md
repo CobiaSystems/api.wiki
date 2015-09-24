@@ -56,15 +56,18 @@ Switch to a different profile.
 > Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
 
 ###Parameters
-* retail_id - Retail ID to switch to
+Name | Type | Description
+-----|------|--------------
+`profile_id`|`integer`|`Profile ID to switch to`
 
 ###Request Example
 ```
-
+curl 'http://cobiasystems.com/rest/admin/profile/switch' --data 'profile_id=123'
 ```
 
 ###Response Example
 ```
+
 ```
 Add
 ---
@@ -84,7 +87,7 @@ Add a new profile.
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/profile/add' --data ''name=Another+New+Profile&category=14&logo=C%3A%5Cfakepath%5Cburn-after-reading.jpg&description=Lorem+ipsum+dolar+sit+amet+vestibulum&website=http%3A%2F%2Fwhatever.com&address=55+Atari+Ave&address_continued=%231200&state=1048&city=1043424&country=234&postal_code=55231&phone=2065555555'
+curl 'http://cobiasystems.com/rest/admin/profile/add' --data 'name=Another+New+Profile&category=14&logo=C%3A%5Cfakepath%5Cburn-after-reading.jpg&description=Lorem+ipsum+dolar+sit+amet+vestibulum&website=http%3A%2F%2Fwhatever.com&address=55+Atari+Ave&address_continued=%231200&state=1048&city=1043424&country=234&postal_code=55231&phone=2065555555'
 ```
 
 ###Response Example
