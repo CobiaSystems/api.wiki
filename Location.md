@@ -38,7 +38,6 @@ curl 'http://cobiasystems.com/rest/public/location/state' --data 'country_id=234
          "id":"1003",
          "state":"Arkansas"
       }
-     <and so forth>
    ]
 }
 ```
@@ -78,8 +77,7 @@ curl 'http://cobiasystems.com/rest/public/location/state' --data 'state_id=1048'
       {  
          "id":"1043853",
          "city":"Addy"
-      },
-      <and so forth..>
+      }
    ]
 }
 ```
