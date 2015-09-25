@@ -12,7 +12,7 @@ None
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/campaign/get_current_campaigns' -X POST -H 'authorization: YourConsumerKey'
+curl 'http://cobiasystems.com/rest/admin/campaign/get_current_campaigns' -X POST -H 'authorization: YourConsumerSecret'
 ```
 
 ###Response Example

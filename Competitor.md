@@ -14,7 +14,7 @@ Name | Type | Description
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/competitor/add' --data 'users=' -X POST -H 'authorization: YourConsumerKey'
+curl 'http://cobiasystems.com/rest/admin/competitor/add' --data 'users=' -X POST -H 'authorization: YourConsumerSecret'
 ```
 
 ###Response Example
@@ -35,7 +35,7 @@ page (optional) - which page, default: 1
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/competitor/get_competitors' --data 'limit=10&page=1'
+curl 'http://cobiasystems.com/rest/admin/competitor/get_competitors' --data 'limit=10&page=1' -X POST -H 'authorization: YourConsumerSecret'
 ```
 
 ###Response Example

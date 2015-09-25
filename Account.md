@@ -12,7 +12,7 @@ None
 
 ###Request Example
 ```
-curl 'http://cobiasystems.lc/rest/admin/account/me' -X POST -H 'authorization: YourConsumerKey'
+curl 'http://cobiasystems.lc/rest/admin/account/me' -X POST -H 'authorization: YourConsumerSecret'
 ```
 
 ###Response Example
@@ -46,7 +46,7 @@ Name | Type | Description
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/public/account/login_basic' --data 'email=email%40cobiasystems.com&password=apasswordhere' -X POST -H 'authorization: YourConsumerKey'
+curl 'http://cobiasystems.com/rest/public/account/login_basic' --data 'email=email%40cobiasystems.com&password=apasswordhere' -X POST -H 'authorization: YourConsumerSecret'
 ```
 
 ###Response Example

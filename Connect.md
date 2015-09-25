@@ -5,14 +5,14 @@ Get Connects
 ---
 Get a list of all current connections
 
-> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
+> Requires a [Consumer Secret](https://github.com/CobiaSystems/api/wiki/Guide:-Obtaining-A-Consumer-Key-And-Secret)
 
 ###Parameters
 None
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/connect/get_connects' -X POST -H 'authorization: YourConsumerKey'
+curl 'http://cobiasystems.com/rest/admin/connect/get_connects' -X POST -H 'authorization: YourConsumerSecret'
 ```
 
 ###Response Example
@@ -42,14 +42,14 @@ Get Twitter Redirect
 ---
 Required to create a redirect url for establishing a new twitter account.
 
-> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
+> Requires a [Consumer Secret](https://github.com/CobiaSystems/api/wiki/Guide:-Obtaining-A-Consumer-Key-And-Secret)
 
 ###Parameters
 None
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/connect/get_twitter_redirect'
+curl 'http://cobiasystems.com/rest/admin/connect/get_twitter_redirect' -X POST -H 'authorization: YourConsumerSecret'
 ```
 
 ###Response Example

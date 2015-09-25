@@ -16,7 +16,7 @@ Name | Type | Description
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/premium/get_premiums' --data 'limit=100&page=1&type=2&getCount=true' -X POST -H 'authorization: YourConsumerKey'
+curl 'http://cobiasystems.com/rest/admin/premium/get_premiums' --data 'limit=100&page=1&type=2&getCount=true' -X POST -H 'authorization: YourConsumerSecret'
 ```
 
 ###Response Example
