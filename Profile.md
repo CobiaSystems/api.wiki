@@ -53,7 +53,10 @@ curl 'http://cobiasystems.com/rest/admin/profile/get_profiles' -X POST -H 'autho
 Switch
 ---
 Switch to a different profile.
+
 > Requires a [Consumer Secret](https://github.com/CobiaSystems/api/wiki/Guide:-Obtaining-A-Consumer-Key-And-Secret)
+
+> NOTICE: An alternative way to using profile switch is to append the header content 'profile_id: #' to specify which profile you wish to interact with.
 
 ###Parameters
 Name | Type | Description
