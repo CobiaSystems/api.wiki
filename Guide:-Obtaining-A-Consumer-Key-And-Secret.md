@@ -1,5 +1,5 @@
 #Obtaining And Using Consumer Secret
 
-* Contact Cobiasystems with support @ Cobiasystems.com to obtain a consumer secret.
-* On each request, use 
+* Contact Support@CobiaSystems.com to request a quote on obtaining a consumer secret.
+* On each request, append the header `authorization: YourConsumerSecret` to authenticate
 
