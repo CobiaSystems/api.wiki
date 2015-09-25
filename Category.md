@@ -10,7 +10,7 @@ None
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/public/category/get_categories'
+curl 'http://cobiasystems.com/rest/public/category/get_categories' -X POST -H 'authorization: YourConsumerKey'
 ```
 
 ###Response Example

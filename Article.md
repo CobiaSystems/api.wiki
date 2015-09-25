@@ -13,7 +13,7 @@ None
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/article/get_articles' --data 'article_id=123'
+curl 'http://cobiasystems.com/rest/admin/article/get_articles' --data 'article_id=123' -X POST -H 'authorization: YourConsumerKey'
 ```
 
 ###Response Example

@@ -13,7 +13,7 @@ None
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/profile/get_profiles'
+curl 'http://cobiasystems.com/rest/admin/profile/get_profiles' -X POST -H 'authorization: YourConsumerKey'
 ```
 
 ###Response Example
@@ -62,7 +62,7 @@ Name | Type | Description
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/profile/switch' --data 'profile_id=123'
+curl 'http://cobiasystems.com/rest/admin/profile/switch' --data 'profile_id=123' -X POST -H 'authorization: YourConsumerKey'
 ```
 
 ###Response Example

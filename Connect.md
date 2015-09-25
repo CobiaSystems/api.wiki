@@ -1,7 +1,7 @@
 #Connect
 The `Connect` resource is used for managing social network connections of a given profile.
 
-List
+Get Connects
 ---
 Get a list of all current connections
 
@@ -12,7 +12,7 @@ None
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/connect/list'
+curl 'http://cobiasystems.com/rest/admin/connect/get_connects' -X POST -H 'authorization: YourConsumerKey'
 ```
 
 ###Response Example
@@ -35,4 +35,25 @@ curl 'http://cobiasystems.com/rest/admin/connect/list'
       }
    ]
 }
+```
+
+
+Get Twitter Redirect
+---
+Required to create a redirect url for establishing a new twitter account.
+
+> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
+
+###Parameters
+None
+
+###Request Example
+```
+curl 'http://cobiasystems.com/rest/admin/connect/get_twitter_redirect'
+```
+
+###Response Example
+
+```
+
 ```

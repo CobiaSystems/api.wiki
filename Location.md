@@ -12,7 +12,7 @@ Name | Type | Description
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/public/location/state' --data 'country_id=234'
+curl 'http://cobiasystems.com/rest/public/location/state' --data 'country_id=234' -X POST -H 'authorization: YourConsumerKey'
 ```
 
 ###Response Example
@@ -57,7 +57,7 @@ Name | Type | Description
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/public/location/state' --data 'state_id=1048'
+curl 'http://cobiasystems.com/rest/public/location/state' --data 'state_id=1048' -X POST -H 'authorization: YourConsumerKey'
 ```
 
 ###Response Example

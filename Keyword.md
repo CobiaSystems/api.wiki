@@ -12,7 +12,7 @@ None
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/keyword/get_keyword_strings'
+curl 'http://cobiasystems.com/rest/admin/keyword/get_keyword_strings' -X POST -H 'authorization: YourConsumerKey'
 ```
 
 ###Response Example

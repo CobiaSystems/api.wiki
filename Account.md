@@ -1,19 +1,18 @@
 #Account
 The `Account` resource contains account-related actions, such as logging in, resetting your password, or creating an account. 
 
-
 Me
 ---
 Get information about current account.
 
-> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
+> Requires a [Consumer Secret](https://github.com/CobiaSystems/api/wiki/Guide:-Obtaining-A-Consumer-Key-And-Secret)
 
 ###Parameters
 None
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/account/me'
+curl 'http://cobiasystems.lc/rest/admin/account/me' -X POST -H 'authorization: YourConsumerKey'
 ```
 
 ###Response Example
@@ -47,7 +46,7 @@ Name | Type | Description
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/public/account/login_basic' --data 'email=email%40cobiasystems.com&password=apasswordhere'
+curl 'http://cobiasystems.com/rest/public/account/login_basic' --data 'email=email%40cobiasystems.com&password=apasswordhere' -X POST -H 'authorization: YourConsumerKey'
 ```
 
 ###Response Example

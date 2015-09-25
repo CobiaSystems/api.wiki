@@ -12,7 +12,7 @@ None
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/billing/get_purchase_profiles'
+curl 'http://cobiasystems.com/rest/admin/billing/get_purchase_profiles' -X POST -H 'authorization: YourConsumerKey'
 ```
 
 ###Response Example

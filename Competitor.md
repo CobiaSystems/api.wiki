@@ -14,7 +14,7 @@ Name | Type | Description
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/competitor/add' --data 'users='
+curl 'http://cobiasystems.com/rest/admin/competitor/add' --data 'users=' -X POST -H 'authorization: YourConsumerKey'
 ```
 
 ###Response Example

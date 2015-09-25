@@ -16,7 +16,7 @@ Name | Type | Description
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/lead/list' --data 'limit=10&page=1&type=2'
+curl 'http://cobiasystems.com/rest/admin/lead/list' --data 'limit=10&page=1&type=2' -X POST -H 'authorization: YourConsumerKey'
 ```
 
 ###Response Example
