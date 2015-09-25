@@ -6,7 +6,7 @@ Get Articles
 ---
 Get a list of articles
 
-> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
+> Requires a [Consumer Secret](https://github.com/CobiaSystems/api/wiki/Guide:-Obtaining-A-Consumer-Key-And-Secret)
 
 ###Parameters
 None

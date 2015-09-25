@@ -6,7 +6,7 @@ Get Profiles
 Request a list of profiles provided account has access to.
 
 
-> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
+> Requires a [Consumer Secret](https://github.com/CobiaSystems/api/wiki/Guide:-Obtaining-A-Consumer-Key-And-Secret)
 
 ###Parameters
 None
@@ -53,7 +53,7 @@ curl 'http://cobiasystems.com/rest/admin/profile/get_profiles' -X POST -H 'autho
 Switch
 ---
 Switch to a different profile.
-> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
+> Requires a [Consumer Secret](https://github.com/CobiaSystems/api/wiki/Guide:-Obtaining-A-Consumer-Key-And-Secret)
 
 ###Parameters
 Name | Type | Description
@@ -72,7 +72,7 @@ curl 'http://cobiasystems.com/rest/admin/profile/switch' --data 'profile_id=123'
 Add
 ---
 Add a new profile.
-> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
+> Requires a [Consumer Secret](https://github.com/CobiaSystems/api/wiki/Guide:-Obtaining-A-Consumer-Key-And-Secret)
 
 ###Parameters
 * name - Name of Profile

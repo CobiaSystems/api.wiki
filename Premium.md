@@ -5,7 +5,7 @@ Get Premiums
 ---
 Request a list of premium entries for currently selected retail.
 
-> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
+> Requires a [Consumer Secret](https://github.com/CobiaSystems/api/wiki/Guide:-Obtaining-A-Consumer-Key-And-Secret)
 
 ###Parameters
 Name | Type | Description

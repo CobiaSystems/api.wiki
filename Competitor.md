@@ -5,7 +5,7 @@ Add
 ---
 Add a competitor to the current profile
 
-> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
+> Requires a [Consumer Secret](https://github.com/CobiaSystems/api/wiki/Guide:-Obtaining-A-Consumer-Key-And-Secret)
 
 ###Parameters
 Name | Type | Description
@@ -27,7 +27,7 @@ Get Competitors
 ---
 Get a list of competitors for the current profile
 
-> Requires a [Cobia Token](https://github.com/CobiaSystems/api/wiki/Account#login-basic)
+> Requires a [Consumer Secret](https://github.com/CobiaSystems/api/wiki/Guide:-Obtaining-A-Consumer-Key-And-Secret)
 
 ###Parameters
 limit (optional) - How many results per page, default: 10
