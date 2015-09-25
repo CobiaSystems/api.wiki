@@ -36,24 +36,3 @@ curl 'http://cobiasystems.com/rest/admin/connect/get_connects' -X POST -H 'autho
    ]
 }
 ```
-
-
-Get Twitter Redirect
----
-Required to create a redirect url for establishing a new twitter account.
-
-> Requires a [Consumer Secret](https://github.com/CobiaSystems/api/wiki/Guide:-Obtaining-A-Consumer-Key-And-Secret)
-
-###Parameters
-None
-
-###Request Example
-```
-curl 'http://cobiasystems.com/rest/admin/connect/get_twitter_redirect' -X POST -H 'authorization: YourConsumerSecret'
-```
-
-###Response Example
-
-```
-
-```
