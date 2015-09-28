@@ -95,8 +95,8 @@ Campaign Type| Name | Type | Description
 `Facebook`|`connect`|`integer`|Connection ID to do the campaign from. (See [Connect](https://github.com/CobiaSystems/api/wiki/Cpmmect) for how to obtain this). Only two types of connections are valid: 2 (FB_PAGE) and 6 (TWITTER).
 `Facebook`|`<connect>_bid_type`|`integer`|Type of bid. There's two types: 1: Daily bid amount, 2: maximum bid amount
 `Facebook`|`<connect>_bid`|`integer`|Bid amount
-`Facebook`|`age_min`|`integer`|Age min in unix epoch
-`Facebook`|`age_max`|`integer`|Age min in unix epoch
+`Facebook`|`age_min`|`integer`|Minimum age of customers you wish to campaign to. Mininum: 12
+`Facebook`|`age_max`|`integer`|Maximum age of customers you wish to campaign to. Maximum: 66
 `Facebook`|`card_cta`|`integer`|Facebook Card Call to Action. Options are: 'SHOP_NOW' => 'Shop Now', 'BOOK_TRAVEL' => 'Book Now', 'OPEN_LINK' => 'Learn More', 'SIGN_UP' => `Facebook`'Sign Up', 'DOWNLOAD' => 'Download', 'WATCH_MORE' => 'Watch More', 'CONTACT_US' => 'Contact Us'
 `Twitter`|`connect`|`integer`|Connection ID to do the campaign from. (See [Connect](https://github.com/CobiaSystems/api/wiki/Connect) for how to obtain this). Only two types of connections are valid: 2 (FB_PAGE) and 6 (TWITTER).
 `Twitter`|`<connect>_bid_type`|`integer`|Type of bid. There's two types: 1: Daily bid amount, 2: maximum bid amount
