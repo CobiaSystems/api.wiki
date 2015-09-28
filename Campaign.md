@@ -90,7 +90,6 @@ Add a campaign.
 ###Parameters
 There's two types of parameters requirements passed based on campaign type.
 
-Facebook
 Campaign Type| Name | Type | Description
 -----|-----|------|--------------
 `Facebook`|`connect`|`integer`|Connection ID to do the campaign from. (See [Connect](https://github.com/CobiaSystems/api/wiki/Cpmmect) for how to obtain this). Only two types of connections are valid: 2 (FB_PAGE) and 6 (TWITTER).
