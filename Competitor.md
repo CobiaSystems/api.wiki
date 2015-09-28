@@ -1,5 +1,5 @@
 #Competitor
-The `Competitor` resource is used for managing competitors of a given profile.
+The `Competitor` resource is used for managing competitors of a given profile. This fuels the [Premium](https://github.com/CobiaSystems/api/wiki/Premium) resource with competitors to research.
 
 Add
 ---
