@@ -1,9 +1,9 @@
 #Lead
 The `Lead` resource is used for fetched processed leads for a specific retail.
 
-List
+Get Leads
 ---
-Get a list of all current leads
+Get a list of all current leads. Leads are seeded via the [Keyword](https://github.com/CobiaSystems/api/wiki/Keyword) resource.
 
 > Requires a [Consumer Secret](https://github.com/CobiaSystems/api/wiki/Guide:-Obtaining-A-Consumer-Key-And-Secret)
 
@@ -16,7 +16,7 @@ Name | Type | Description
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/lead/list' --data 'limit=10&page=1&type=2' -X POST -H 'authorization: YourConsumerSecret'
+curl 'http://cobiasystems.com/rest/admin/lead/get_leads' --data 'limit=10&page=1&type=2' -X POST -H 'authorization: YourConsumerSecret'
 ```
 
 ###Response Example
