@@ -104,28 +104,29 @@ Campaign Type| Name | Type | Description
 `Twitter`|`<connect>_total_bid`|`integer`|Bid amount total, this is how many credits will be spent before the campaign ends.
 `Twitter`|`keywords`|`Array`|Keywords to target in twitter campaign
 `Twitter`|`tw_card_cta`|`string`|Call-To-Action text for Twitter Campaigns. Options are: 0 => 'Read more', 1 => 'Shop now', 2 => 'View now', 3 => 'Visit now', 4 => 'Book now', 5 => 'Learn more', 6 => 'Play now', 7 => 'Bet now', 8 => 'Donate', 9 => 'Apply here', 10 => 'Quote here', 11 => 'Order now', 12 => 'Book tickets', 13 => 'Enroll now', 14 => 'Find a card', 15 => 'Get a quote', 16 => 'Get tickets', 17 => 'Locate a dealer', 18 => 'Order online', 19 => 'Preorder now', 20 => 'Schedule now', 21 => 'Sign up now', 22 => 'Subscribe', 23 => 'Register now'
+`All`|`name`|`string`|Unique name to title this campaign
+`All`|`headline`|`string`|Headline to display on card
 `All`|`card_link`|`string`|URL to link the campaign to
+`All`|`card_message`|`string`|Message to display on card.
 `All`|`page_id`|`integer`|Landing page to link the campaign to
 `All`|`card_image_id`|`integer`|Twitter Card Image ID. This is created via the [Gallery](https://github.com/CobiaSystems/api/wiki/Gallery) Resource.
 `All`|`gender`|`integer`|Gender preference. Options are: 0 => 'Any Gender', 1 => 'Men Only', 2 => 'Women Only'
 `All`|`language`|`integer`|Language preference. Options are: 0 =>'arabic', 1 =>'chinese', 2 =>'dutch', 3 =>'english', 4 =>'finnish', 5 =>'french', 6 =>'german', 7 =>'hindi', 8 =>'indonesian', 9 =>'italian', 10 =>'japanese', 11 =>'korean', 12 =>'norwegian', 13 =>'persian', 14 =>'polish', 15 =>'portugues', 16 =>'russian', 17 =>'spanish', 18 =>'swedish', 19 =>'thai', 20 =>'turkish'
-
-
+`All`|`start_date`|`string`|When to start the campaign
+`All`|`end_date`|`string`|When to end the campaign
 
 ###Request Example
 ```
-curl 'http://cobiasystems.com/rest/admin/campaign/add' -X POST -H 'authorization: YourConsumerSecret' --data ''
+curl 'http://cobiasystems.com/rest/admin/campaign/add' -X POST -H 'authorization: YourConsumerSecret' --data 'name=Whatever&start_date=Thu+Oct+01+2015+13%3A17%3A11+GMT-0700+(PDT)&end_date=Sat+Oct+17+2015+13%3A17%3A16+GMT-0700+(PDT)&connect%5B%5D=177&card_message=figiugou&card_headline=yufiguigiu&card_content=Guy+with+a+trumpet&card_image_id=1735&fb_cta=&tw_cta=0&card_link=http%3A%2F%2Fgoogle.com&page_id=&gender=1&language%5B%5D=3&language%5B%5D=17&keyword%5B%5D=31926&age_min=&age_max=&177_daily_bid=2&177_total_bid=10'
 ```
 
 ###Response Example
 
 ```
-{
+{  
    "Status":1,
-   "Message":"",
-   "Data":[  
-      {  
-      }
-   ]
+   "Message":"Successfully created campaign 'Whatever'.",
+   "Data":"",
+   "isSubscribed":1
 }
 ```
