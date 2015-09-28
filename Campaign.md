@@ -91,32 +91,25 @@ Add a campaign.
 There's two types of parameters requirements passed based on campaign type.
 
 Facebook
-Name | Type | Description
------|------|--------------
-`connect`|`integer`|Connection ID to do the campaign from. (See [Connect](https://github.com/CobiaSystems/api/wiki/Cpmmect) for how to obtain this). Only two types of connections are valid: 2 (FB_PAGE) and 6 (TWITTER).
-`<connect>_bid_type`|`integer`|Type of bid. There's two types: 1: Daily bid amount, 2: maximum bid amount
-`<connect>_bid`|`integer`|Bid amount
-`age_min`|`integer`|Age min in unix epoch
-`age_max`|`integer`|Age min in unix epoch
-`card_cta`|integer`|Facebook Card Call to Action. Options are: 'SHOP_NOW' => 'Shop Now', 'BOOK_TRAVEL' => 'Book Now', 'OPEN_LINK' => 'Learn More', 'SIGN_UP' => 'Sign Up', 'DOWNLOAD' => 'Download', 'WATCH_MORE' => 'Watch More', 'CONTACT_US' => 'Contact Us'
-Twitter
-Name | Type | Description
------|------|--------------
-`connect`|`integer`|Connection ID to do the campaign from. (See [Connect](https://github.com/CobiaSystems/api/wiki/Connect) for how to obtain this). Only two types of connections are valid: 2 (FB_PAGE) and 6 (TWITTER).
-`<connect>_bid_type`|`integer`|Type of bid. There's two types: 1: Daily bid amount, 2: maximum bid amount
-`<connect>_daily_bid`|`integer`|Bid amount per day
-`<connect>_total_bid`|`integer`|Bid amount total, this is how many credits will be spent before the campaign ends.
-`keywords`|`Array`|Keywords to target in twitter campaign
-`tw_card_cta`|`string`|Call-To-Action text for Twitter Campaigns. Options are: 0 => 'Read more', 1 => 'Shop now', 2 => 'View now', 3 => 'Visit now', 4 => 'Book now', 5 => 'Learn more', 6 => 'Play now', 7 => 'Bet now', 8 => 'Donate', 9 => 'Apply here', 10 => 'Quote here', 11 => 'Order now', 12 => 'Book tickets', 13 => 'Enroll now', 14 => 'Find a card', 15 => 'Get a quote', 16 => 'Get tickets', 17 => 'Locate a dealer', 18 => 'Order online', 19 => 'Preorder now', 20 => 'Schedule now', 21 => 'Sign up now', 22 => 'Subscribe', 23 => 'Register now'
-
-Always required parameters
-Name | Type | Description
------|------|--------------
-`card_link`|`string`|URL to link the campaign to
-`page_id`|`integer`|Landing page to link the campaign to
-`card_image_id`|`integer`|Twitter Card Image ID. This is created via the [Gallery](https://github.com/CobiaSystems/api/wiki/Gallery) Resource.
-`gender`|`integer`|Gender preference. Options are: 0 => 'Any Gender', 1 => 'Men Only', 2 => 'Women Only'
-`language`|`integer`|Language preference. Options are: 0 =>'arabic', 1 =>'chinese', 2 =>'dutch', 3 =>'english', 4 =>'finnish', 5 =>'french', 6 =>'german', 7 =>'hindi', 8 =>'indonesian', 9 =>'italian', 10 =>'japanese', 11 =>'korean', 12 =>'norwegian', 13 =>'persian', 14 =>'polish', 15 =>'portugues', 16 =>'russian', 17 =>'spanish', 18 =>'swedish', 19 =>'thai', 20 =>'turkish'
+Campaign Type| Name | Type | Description
+-----|-----|------|--------------
+`Facebook`|`connect`|`integer`|Connection ID to do the campaign from. (See [Connect](https://github.com/CobiaSystems/api/wiki/Cpmmect) for how to obtain this). Only two types of connections are valid: 2 (FB_PAGE) and 6 (TWITTER).
+`Facebook``<connect>_bid_type`|`integer`|Type of bid. There's two types: 1: Daily bid amount, 2: maximum bid amount
+`Facebook``<connect>_bid`|`integer`|Bid amount
+`Facebook``age_min`|`integer`|Age min in unix epoch
+`Facebook``age_max`|`integer`|Age min in unix epoch
+`Facebook``card_cta`|integer`|Facebook Card Call to Action. Options are: 'SHOP_NOW' => 'Shop Now', 'BOOK_TRAVEL' => 'Book Now', 'OPEN_LINK' => 'Learn More', 'SIGN_UP' => `Facebook`'Sign Up', 'DOWNLOAD' => 'Download', 'WATCH_MORE' => 'Watch More', 'CONTACT_US' => 'Contact Us'
+`Twitter`|`connect`|`integer`|Connection ID to do the campaign from. (See [Connect](https://github.com/CobiaSystems/api/wiki/Connect) for how to obtain this). Only two types of connections are valid: 2 (FB_PAGE) and 6 (TWITTER).
+`Twitter`|`<connect>_bid_type`|`integer`|Type of bid. There's two types: 1: Daily bid amount, 2: maximum bid amount
+`Twitter`|`<connect>_daily_bid`|`integer`|Bid amount per day
+`Twitter`|`<connect>_total_bid`|`integer`|Bid amount total, this is how many credits will be spent before the campaign ends.
+`Twitter`|`keywords`|`Array`|Keywords to target in twitter campaign
+`Twitter`|`tw_card_cta`|`string`|Call-To-Action text for Twitter Campaigns. Options are: 0 => 'Read more', 1 => 'Shop now', 2 => 'View now', 3 => 'Visit now', 4 => 'Book now', 5 => 'Learn more', 6 => 'Play now', 7 => 'Bet now', 8 => 'Donate', 9 => 'Apply here', 10 => 'Quote here', 11 => 'Order now', 12 => 'Book tickets', 13 => 'Enroll now', 14 => 'Find a card', 15 => 'Get a quote', 16 => 'Get tickets', 17 => 'Locate a dealer', 18 => 'Order online', 19 => 'Preorder now', 20 => 'Schedule now', 21 => 'Sign up now', 22 => 'Subscribe', 23 => 'Register now'
+`All`|`card_link`|`string`|URL to link the campaign to
+`All`|`page_id`|`integer`|Landing page to link the campaign to
+`All`|`card_image_id`|`integer`|Twitter Card Image ID. This is created via the [Gallery](https://github.com/CobiaSystems/api/wiki/Gallery) Resource.
+`All`|`gender`|`integer`|Gender preference. Options are: 0 => 'Any Gender', 1 => 'Men Only', 2 => 'Women Only'
+`All`|`language`|`integer`|Language preference. Options are: 0 =>'arabic', 1 =>'chinese', 2 =>'dutch', 3 =>'english', 4 =>'finnish', 5 =>'french', 6 =>'german', 7 =>'hindi', 8 =>'indonesian', 9 =>'italian', 10 =>'japanese', 11 =>'korean', 12 =>'norwegian', 13 =>'persian', 14 =>'polish', 15 =>'portugues', 16 =>'russian', 17 =>'spanish', 18 =>'swedish', 19 =>'thai', 20 =>'turkish'
 
 
 
