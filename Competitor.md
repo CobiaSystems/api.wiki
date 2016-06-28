@@ -56,3 +56,32 @@ curl 'http://cobiasystems.com/rest/admin/competitor/get_competitors' --data 'lim
    ]
 }
 ```
+
+
+
+
+
+
+Delete
+---
+Delete a competitor from current profile
+
+> Requires a [Consumer Secret](https://github.com/CobiaSystems/api/wiki/Guide:-Obtaining-A-Consumer-Key-And-Secret)
+
+###Parameters
+competitor_id - id of competitor to remove
+
+###Request Example
+```
+curl 'http://cobiasystems.com/rest/admin/competitor/delete' --data 'competitor_id=12345' -X POST -H 'authorization: YourConsumerSecret'
+```
+
+###Response Example
+
+```
+{  
+   "Status":1,
+   "Message":"Success",
+   "Data": []
+}
+```
